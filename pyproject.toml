@@ -1,0 +1,9 @@
+[project]
+name = "clawhunt-2496-sales-handover"
+version = "0.1.0"
+description = "会员空间平台 · 会员经理领取交接、退回补充与同步会员 CRM 接口"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
